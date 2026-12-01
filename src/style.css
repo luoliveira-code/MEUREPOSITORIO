@@ -1,16 +1,107 @@
+
+/*gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f7f5;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
 header {
     background-color: #006437;
-    color: white ;
+    color: white;
     padding: 10px;
-    
 }
 
 header h1 {
     text-align: center;
     color: #d1eee1;
-    
+    font-weight: bold;
+    margin-top: 10px;
 }
-/*parte da história */
+
+header p {
+    margin-bottom: 5px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+/*navegação */
+.navbar {
+    background-color: #004d2a;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: white;
+    font-weight: bold;
+    padding: 10px 12px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #d1eee1;
+    background-color: #006437;
+    border-radius: 5px;
+}
+
+.navbar form {
+    margin: 8px 0;
+}
+
+.navbar input[type="search"] {
+    min-width: 210px;
+}
+
+/* conteudo principal */
+main {
+    min-height: 60vh;
+    padding-top: 15px;
+    padding-bottom: 25px;
+}
+
+main h2 {
+    color: #006437;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.subtitulo,
+main h3 {
+    color: #006437;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.texto-introducao {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+}
+
+/* História */
 .historia {
     background-color: #006437;
     color: white;
@@ -19,145 +110,177 @@ header h1 {
     border-radius: 10px;
     max-width: 1000px;
 }
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    background-color: #004d2a;
-    padding: 10px;
+
+.historia article {
+    margin-bottom: 30px;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 8px 12px;
+.historia article:last-child {
+    margin-bottom: 0;
 }
 
-nav a:hover {
-    background-color: #006437;
-    border-radius: 5px;
+.historia h3 {
+    color: #d1eee1;
 }
 
-header img {
-width: 100px;
-display: block;
-margin: auto;
-
+.historia p {
+    font-size: 17px;
+    line-height: 1.8;
 }
 
-main h2 {
-    color: #006437;
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 20px;
-    font-weight: bold;
-    text-transform: uppercase;
-    
+.imagem-historia {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    margin: 15px auto;
+    border-radius: 8px;
 }
 
-/* Estilização da lista */
-ul {
-    background-color: #006437;  
-    color: white;                
-    padding: 30px 50px;
-    margin: 20px auto;
-    border-radius: 10px;
-    max-width: 1000px;
+/* Títulos */
+.imagem-trofeu {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    max-height: 300px;
+    height: auto;
+    object-fit: contain;
+    margin: 20px auto 0;
+    border-radius: 8px;
 }
 
-li {
-    font-size: 18px;
-    margin-bottom: 15px;
-    color: white;              
-    line-height: 1.6;
-}
-
-li strong {
-    color:#d1eee1;             
-    font-weight: bold;
-}
-
-
-main h3 {
-    color: #006437;           
-    text-align: center;
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-
-img {
-
-width: 500px;
-height: 300px;
-object-fit: cover;
-justify-content: center;
-}
-.logo {
-    width: 100px;
-    height: 100px;
-}
-/* Seção Ídolos */
-.idolos-secao {
-    background-color: #006437;
-    color: white;
-    padding: 20px;
-    margin: 20px auto;
-    max-width: 800px;
-    text-align: center;
-    border-radius: 10px;
-}
-
-/* Lista de Ídolos */
+/* Ídolos */
 .idolos-lista {
     list-style: none;
     padding: 0;
     margin: 30px auto;
-    max-width: 800px;
 }
 
 .idolos-lista li {
-    background-color: #f9f9f9;
+    margin-bottom: 10px;
+}
+
+.idolo-item {
+    background-color: white;
     padding: 20px;
-    margin-bottom: 20px;
     border-radius: 10px;
+    border: 1px solid #d8e5dc;
     display: flex;
     align-items: center;
     gap: 20px;
+    height: 100%;
 }
 
-.idolos-lista li span {
-    font-size: 16px;
+.idolo-item p {
+    margin: 8px 0 0;
     color: #333;
 }
 
-.idolos-lista li strong {
+.idolo-item strong {
     color: #006437;
-    font-size: 18px;
+    font-size: 20px;
 }
 
-/* Imagem do Ídolo */
 .idolo-img {
-    width: 100px;
-    height: 100px;
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
     border: 4px solid #006437;
     object-fit: cover;
+    flex-shrink: 0;
 }
 
-/*imagem + texto lado */
-.container-imagem-texto {
-    display: flex;
-    align-items: center;
-    gap:20px;
+.observacao {
+    text-align: center;
+    font-style: italic;
+    margin: 25px 0;
 }
 
-/* Texto do retrospecto */
-.texto-retrospecto {
-    flex: 1;
+/* Jogos históricos */
+.jogo-card {
+    border: 2px solid #006437;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
 }
 
-.imagem-trofeu {
-width: 200px;
-height: 300px;
+.jogo-card:hover {
+    transform: translateY(-4px);
+}
+
+.jogo-card .card-body {
+    padding: 22px;
+}
+
+.jogo-card .card-title {
+    color: #006437;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.jogo-card .card-text {
+    color: #333;
+}
+
+/* baguios encontrados pela pesquisa */
+[hidden] {
+    display: none !important;
+}
+
+.mensagem-pesquisa {
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Rodape */
+footer {
+    background-color: #004d2a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    main h2 {
+        font-size: 27px;
+    }
+
+    .historia {
+        padding: 20px;
+    }
+
+    .historia p {
+        font-size: 16px;
+    }
+
+    .idolo-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .idolo-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .navbar form {
+        width: 100%;
+        padding-bottom: 10px;
+    }
+
+    .navbar input[type="search"] {
+        width: 100%;
+    }
 }
